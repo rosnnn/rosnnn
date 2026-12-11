@@ -1,3 +1,4 @@
+```html
 <div align="center">
   <!-- Top: Iteration SVG -->
   <img src="iteration.svg" width="150" alt="Iteration System" />
@@ -39,64 +40,70 @@
 </div>
 
 ### 🛰️ Core Diagnostics
+```yaml
 Host: ROSHAN-MAIN-DECK
 Core: Full-Stack Engineering & Machine Learning
 Base: Bengaluru, India
-Education: B.E. in Computer Science (Sri Krishna Institute of Technology, VTU)
+Education: B.E. in Computer Science (VTU)
 GPA: 8.23/10.0 (Aug 2022 - May 2026)
 Status: Online
-
+```
 
 ### 🛠️ Combat Tech Stack
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Languages** | Python, JavaScript, TypeScript, Java, Dart, SQL |
-| **Frontend/Mobile** | React, Next.js, Flutter, HTML5, CSS3 |
-| **Backend & APIs** | Node.js, FastAPI, Django, REST APIs, Celery, Microservices |
-| **AI/ML Core** | PyTorch, scikit-learn, Pandas, NumPy, LSTM/GRU, LLM Integration |
-| **Data & Cloud** | PostgreSQL, MongoDB, Redis, AWS (EC2, S3, Lambda), Docker, Kubernetes |
-| **Developer Tools** | Antigravity, Cursor, Claude, GitHub Copilot |
+| **Languages** | JavaScript (ES6+), TypeScript, Python, SQL, Java |
+| **Frontend/Mobile** | React, React 19, React Native, Zod, Responsive UI |
+| **Backend & APIs** | Node.js, Express.js, FastAPI, REST APIs, JWT Authentication, Kafka |
+| **Databases** | PostgreSQL, MongoDB, Redis, SQL, H2 |
+| **Testing & Tools** | Cypress, Unit/Integration Testing, Git, GitHub, Docker, AWS (EC2), VS Code |
+| **Practices** | Agile/Scrum, CI/CD, System Design, Cross-functional Collaboration |
 
 ### 🚀 Work Experience
 
-* **Full Stack Engineer** @ *Zetheta Algorithms* (Jun 2026 – Jul 2026)
-  * Built *LendSwift*, an 8-step multi-step loan application form (React 19, React Hook Form, Zod) with encrypted auto-save, e-signature capture, and a 30+ case Cypress test suite.
-  * Designed a 12-domain SAP S/4HANA-to-analytics integration architecture with retry/circuit breaker/DLQ framework.
-  * Authored a multi-region DR architecture for payment systems and built an event-driven notification engine.
-  * **Stack**: React 19, TypeScript, Node.js, Kafka, RabbitMQ, Redis, Terraform, OpenAPI, Cypress.
-* **Machine Learning Intern** @ *Karunadu Technologies Pvt. Ltd.* (Feb 2026 – May 2026)
-  * Built a Movie Classification and Rating Prediction system and a Job Role Prediction model using supervised machine learning.
-  * Performed data preprocessing, feature engineering, model training, and evaluation.
-  * **Stack**: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Jupyter Notebook.
-* **Software Development Intern** @ *Visabi Technologies Pvt. Ltd.* (Oct 2025 – Feb 2026)
-  * Developed the sign-in/sign-up flow of the Android app in Flutter and extended development across React-based screens (vERP 2.0).
-  * Re-architected the web ERP from single-tenant to multi-tenant, leading a substantial revamp of the web application.
-  * **Stack**: Flutter, Dart, React, PostgreSQL, REST APIs, Android.
+* **Full Stack Developer Intern** @ *Visabi Technologies Pvt. Ltd.* (Oct 2025 – Dec 2026)
+  * Built the React Native sign-in/sign-up flow and React screens for vERP 2.0, live on the Google Play Store.
+  * Re-architected the web ERP from single-tenant to multi-tenant, improving application structure and user experience.
+  * Integrated REST APIs across React web and React Native mobile clients; worked in Agile sprints with the team.
+  * **Stack**: React, React Native, PostgreSQL, REST APIs.
 
 ### 🌌 Academic Projects & Virtual Labs
 
 * **FinSight — AI Personal Finance Platform** [Published: JETIR2512044]
-  * React + FastAPI dashboard with LSTM/GRU forecasting (92%/90% accuracy) and Solana/Web3.js fiat + crypto tracking.
+  * React + FastAPI dashboard with LSTM/GRU forecasting (92%/90% accuracy).
+  * Built a Node.js/Express and MongoDB backend with JWT authentication, REST APIs, Gemini statement parsing, and Solana tracking.
+  * 2nd Runner-Up at project exhibition.
+
 * **Job OS — Multi-Agent Job Acquisition Platform**
   * 10+ agent pipeline for job aggregation, resume-to-job LLM matching, and Playwright-based ATS automation.
+  * Implemented multi-board job sync and Gmail inbox tracking; Dockerized and deployed on AWS EC2.
+
+* **Zetheta Algorithms** (Full Stack Engineering Certification Program)
+  * Built LendSwift, an 8-step loan application form (React 19, TypeScript, Zod) with auto-save, e-signatures, and 30+ Cypress tests.
+  * Designed a 12-domain SAP S/4HANA integration and multi-region disaster recovery architecture.
+  * **Stack**: React 19, TypeScript, Node.js, Kafka, Redis, Cypress.
+
 * **JPMorgan Chase & Co.** (Software Engineering Job Simulation)
   * Completed practical tasks in Kafka integration, H2 database integration, and REST API controller design.
+
 * **Walmart Global Tech** (Advanced Software Engineering Job Simulation)
   * Completed practical tasks in advanced data structures, software architecture, and relational database design.
 
 ---
 
 ### 📡 Transmission Signal
+```text
   ⚡ Batcave Mainframe v3.5 (Oracle Secure Terminal) ⚡
   ────────────────────────────────────────────────────────────────
   [+] System Status : Online & Monitoring Gotham's grid.
   [+] Last Transmission: "It's not who I am underneath, but what I do that defines me."
   ────────────────────────────────────────────────────────────────
-
+```
 
 <br/>
 
 <div align="center">
   <img src="alien.svg" width="350" alt="Alien" />
 </div>
+```
