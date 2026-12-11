@@ -61,9 +61,10 @@ Status: Online
 ### 🚀 Work Experience
 
 * **Software Development Intern** @ *Visabi Technologies Pvt. Ltd.* (Oct 2025 – Dec 2026)
-  * Developed the sign-in/sign-up flow of the Android app in Flutter and extended development across React-based screens (vERP 2.0).
+  * Built the React Native sign-in/sign-up flow and React screens for vERP 2.0, live on the Google Play Store.
+  * Integrated REST APIs across React web and React Native mobile clients; worked in Agile sprints with the team.
   * Re-architected the web ERP from single-tenant to multi-tenant, leading a substantial revamp of the web application.
-  * **Stack**: Flutter, Dart, React, PostgreSQL, REST APIs, Android.
+  * **Stack**: React, React Native, PostgreSQL, REST APIs.
 
 ### 🌌 Academic Projects & Virtual Labs
 
